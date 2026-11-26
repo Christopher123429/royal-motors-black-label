@@ -1,0 +1,9 @@
+{
+  "name": "royal-motors-black-label",
+  "version": "5.6.0",
+  "private": true,
+  "description": "ROYAL MOTORS Black Label 5.6 — compra directa por WhatsApp e interiores fotográficos por modelo",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
